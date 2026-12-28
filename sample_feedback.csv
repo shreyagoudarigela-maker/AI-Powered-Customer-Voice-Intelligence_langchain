@@ -1,0 +1,6 @@
+customer_id,review,product_version
+101,Payment fails during checkout.,1.0
+102,The application is very slow.,1.0
+103,Please add dark mode.,1.1
+104,Customer support is not responding.,1.1
+105,I want multiple payment options.,1.2

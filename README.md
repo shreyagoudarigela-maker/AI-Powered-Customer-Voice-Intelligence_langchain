@@ -733,4 +733,4 @@ This project demonstrates the practical application of Generative AI in customer
 **Shreya Goudarigela**
 
 - **GitHub:** https://github.com/shreyagoudarigela-maker/AI-Powered-Customer-Voice-Intelligence_langchain
-- **LinkedIn:** https://www.linkedin.com/in/shreya-arigela/
+- **LinkedIn:** https://lnkd.in/p/dGP7Du4a

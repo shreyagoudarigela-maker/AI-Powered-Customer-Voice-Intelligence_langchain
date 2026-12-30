@@ -63,7 +63,7 @@ The project also aims to:
 
 ---
 
-## 📸 Application Screenshots
+## 📸 streamlit application
 
 The Streamlit application provides an interactive interface for customer feedback analysis and product decision support using Generative AI and LangChain.
 
